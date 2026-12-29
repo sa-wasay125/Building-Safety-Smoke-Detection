@@ -9,7 +9,7 @@
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.10-FF6F00?logo=tensorflow&logoColor=white)](https://tensorflow.org)
 [![YOLOv8](https://img.shields.io/badge/YOLOv8-Ultralytics-7B2FBE)](https://ultralytics.com)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-1.6.1-F7931E?logo=scikit-learn&logoColor=white)](https://scikit-learn.org)
-[![Railway](https://img.shields.io/badge/Deployed-Railway-0B0D0E?logo=railway)](https://railway.app)
+[![Railway](https://img.shields.io/badge/Railway-deploy_ready-0B0D0E?logo=railway)](https://railway.app)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
 ---
@@ -418,9 +418,7 @@ All seven classifiers were trained on 62,630 IoT sensor readings (80/20 train-te
 
 ## 🌐 Live Demo
 
-🔗 **[https://building-safety-smoke-detection-production.up.railway.app](https://building-safety-smoke-detection-production.up.railway.app)**
-
-> Hosted on Railway (asia-southeast1). CNN inference may take 8–10 seconds on the free-tier CPU-only server.
+> The Railway demo is offline at the moment. To try the app, follow the [Quick Start](#-quick-start) and run it locally; the [screenshots](#-screenshots) show every page.
 
 ---
 
